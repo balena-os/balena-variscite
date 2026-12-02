@@ -1,4 +1,29 @@
 - commits:
+    - subject: Update balena-yocto-scripts to 4e192e912a97f1d87a7a3bb92697898e7d81b878
+      hash: 4d2956ed5fb961cf6fbb278c89d6174feb2b89b7
+      body: Update balena-yocto-scripts
+      footer:
+        Changelog-entry: Update balena-yocto-scripts to 4e192e912a97f1d87a7a3bb92697898e7d81b878
+        changelog-entry: Update balena-yocto-scripts to 4e192e912a97f1d87a7a3bb92697898e7d81b878
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update balena-io/balena-cli to v25.2.46
+              hash: ad359d73e600869ee83a97308b7f4abd3b2ae829
+              body: |
+                Update balena-io/balena-cli from 25.2.44 to 25.2.46
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: balena-yocto-scripts-1.44.7
+          title: ""
+          date: 2026-12-02T01:49:50.107Z
+  version: 9.2.0+rev2
+  title: ""
+  date: 2026-12-02T02:42:35.602Z
+- commits:
     - subject: Update layers/meta-variscite-bsp-imx to
         80c619d7dddb34677a3483b0341299f0c9504eb7
       hash: 8a896aa538cbb3e92c9c17011cfde8395036c2db
