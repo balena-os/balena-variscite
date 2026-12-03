@@ -1,4 +1,19 @@
 - commits:
+    - subject: Update layers/meta-variscite-bsp-imx to
+        18ee628176974e5926affdcc426e2411b48196df
+      hash: 2628b058fe579bbbed7153a17d2b99e2995ccc0e
+      body: Update layers/meta-variscite-bsp-imx
+      footer:
+        Changelog-entry: Update layers/meta-variscite-bsp-imx to
+          18ee628176974e5926affdcc426e2411b48196df
+        changelog-entry: Update layers/meta-variscite-bsp-imx to
+          18ee628176974e5926affdcc426e2411b48196df
+      author: balena-renovate[bot]
+      nested: []
+  version: 9.3.0+rev2
+  title: ""
+  date: 2026-12-03T14:39:11.826Z
+- commits:
     - subject: Update balena-yocto-scripts to 763a402476ad3c66628e43c4982a30a39ce7a8aa
       hash: 3e43483d78f605103a09dec78cd02b5f2c2567ee
       body: Update balena-yocto-scripts
