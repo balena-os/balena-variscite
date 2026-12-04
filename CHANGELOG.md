@@ -1,6 +1,12 @@
 Change log
 -----------
 
+# v9.3.1
+## (2026-12-04)
+
+* Update layers/poky to 0096c7084e2bcfb9f136e827a7fe94920744ac6a [balena-renovate[bot]]
+* Update layers/meta-balena to 2c75a94016fede62938a329562b3cffdd281329d [balena-renovate[bot]]
+
 # v9.3.0+rev2
 ## (2026-12-03)
 

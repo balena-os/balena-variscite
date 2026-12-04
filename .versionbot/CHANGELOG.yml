@@ -1,4 +1,24 @@
 - commits:
+    - subject: Update layers/poky to 0096c7084e2bcfb9f136e827a7fe94920744ac6a
+      hash: 810d365b59813129864de5dfd41c615a24b4b4a5
+      body: Update layers/poky
+      footer:
+        Changelog-entry: Update layers/poky to 0096c7084e2bcfb9f136e827a7fe94920744ac6a
+        changelog-entry: Update layers/poky to 0096c7084e2bcfb9f136e827a7fe94920744ac6a
+      author: balena-renovate[bot]
+      nested: []
+    - subject: Update layers/meta-balena to 2c75a94016fede62938a329562b3cffdd281329d
+      hash: 1bbc7c40f3b42e19bd5287ffa7a9ba94df9b1992
+      body: Update layers/meta-balena
+      footer:
+        Changelog-entry: Update layers/meta-balena to 2c75a94016fede62938a329562b3cffdd281329d
+        changelog-entry: Update layers/meta-balena to 2c75a94016fede62938a329562b3cffdd281329d
+      author: balena-renovate[bot]
+      nested: []
+  version: 9.3.1
+  title: ""
+  date: 2026-12-04T08:31:42.904Z
+- commits:
     - subject: Update layers/meta-variscite-bsp-imx to
         18ee628176974e5926affdcc426e2411b48196df
       hash: 2628b058fe579bbbed7153a17d2b99e2995ccc0e
