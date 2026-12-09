@@ -1,4 +1,19 @@
 - commits:
+    - subject: Update layers/meta-openembedded to
+        4cfdccb464215941c86909ed2539908d6e264adb
+      hash: 005306cab0025bf4f99d9220deed17486f87bf89
+      body: Update layers/meta-openembedded
+      footer:
+        Changelog-entry: Update layers/meta-openembedded to
+          4cfdccb464215941c86909ed2539908d6e264adb
+        changelog-entry: Update layers/meta-openembedded to
+          4cfdccb464215941c86909ed2539908d6e264adb
+      author: balena-renovate[bot]
+      nested: []
+  version: 9.3.4+rev1
+  title: ""
+  date: 2026-12-09T06:43:01.389Z
+- commits:
     - subject: Update layers/meta-balena to 3ef3482bfab3f548da811357da2120ec2133f05e
       hash: 6c0907c2e4b65edd12a42e0a5595eec270b6f428
       body: Update layers/meta-balena
