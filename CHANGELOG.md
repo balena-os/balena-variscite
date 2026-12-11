@@ -1,6 +1,11 @@
 Change log
 -----------
 
+# v9.3.5+rev1
+## (2026-12-11)
+
+* Update layers/meta-variscite-bsp-imx to c994221c42fe83170f08c9deabeb62b8760e31c4 [balena-renovate[bot]]
+
 # v9.3.5
 ## (2026-12-10)
 
