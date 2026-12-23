@@ -1,4 +1,30 @@
 - commits:
+    - subject: Update layers/meta-balena to 8b6f50142517978783d1da21b62c3e8571e9179d
+      hash: a711d909aa940b98cf8d74950305594dda5a4d24
+      body: Update layers/meta-balena
+      footer:
+        Changelog-entry: Update layers/meta-balena to 8b6f50142517978783d1da21b62c3e8571e9179d
+        changelog-entry: Update layers/meta-balena to 8b6f50142517978783d1da21b62c3e8571e9179d
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: sanitize upgrade_available
+              hash: 4b32ddd4ae975ea8e7802215102e229cf718eccd
+              body: ""
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Yann CARDAILLAC <yann.cardaillac@balena.io>
+                signed-off-by: Yann CARDAILLAC <yann.cardaillac@balena.io>
+              author: Yann CARDAILLAC
+              nested: []
+          version: meta-balena-9.4.7
+          title: ""
+          date: 2026-12-23T11:13:34.705Z
+  version: 9.4.7
+  title: ""
+  date: 2026-12-23T12:36:25.658Z
+- commits:
     - subject: Update layers/meta-variscite-bsp-imx to
         bf5e915c8722860efd3182b870eda851d13ae141
       hash: 365119c658ff6264c273e16c460136d81c4311fe
