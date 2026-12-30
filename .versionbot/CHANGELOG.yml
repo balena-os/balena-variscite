@@ -1,4 +1,29 @@
 - commits:
+    - subject: Update layers/meta-balena to 26fca74fae34d273f7132daa204f4a1af21118ee
+      hash: 887d6dc5df905b74869f71714a0fb6197296a2d5
+      body: Update layers/meta-balena
+      footer:
+        Changelog-entry: Update layers/meta-balena to 26fca74fae34d273f7132daa204f4a1af21118ee
+        changelog-entry: Update layers/meta-balena to 26fca74fae34d273f7132daa204f4a1af21118ee
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update docker Docker tag to v19.03.15
+              hash: b99de143bc74981667877919bb4c45325a3196f5
+              body: |
+                Update docker from 19.03.10 to 19.03.15
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: meta-balena-9.4.10
+          title: ""
+          date: 2026-12-30T19:11:25.261Z
+  version: 9.4.10
+  title: ""
+  date: 2026-12-30T20:29:11.926Z
+- commits:
     - subject: Update layers/meta-variscite-bsp-imx to
         775f71f424e7522deba012e5b131ec39d9597ced
       hash: 6050dc6ee86f1745a6509aca901126831d23a46e
