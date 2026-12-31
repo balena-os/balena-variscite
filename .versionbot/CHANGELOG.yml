@@ -1,5 +1,20 @@
 - commits:
     - subject: Update layers/meta-variscite-bsp-imx to
+        daef71b1aad365e2c5422d3a2d7af72d19a7b03f
+      hash: 9926b10386b2791fd07e9997f8bb5f21cc2a840a
+      body: Update layers/meta-variscite-bsp-imx
+      footer:
+        Changelog-entry: Update layers/meta-variscite-bsp-imx to
+          daef71b1aad365e2c5422d3a2d7af72d19a7b03f
+        changelog-entry: Update layers/meta-variscite-bsp-imx to
+          daef71b1aad365e2c5422d3a2d7af72d19a7b03f
+      author: balena-renovate[bot]
+      nested: []
+  version: 9.4.10+rev3
+  title: ""
+  date: 2026-12-31T22:20:34.322Z
+- commits:
+    - subject: Update layers/meta-variscite-bsp-imx to
         b087f3c7d41fea8c886bf982a951539541969463
       hash: 1fe25a0cc0888a80b7e0b3e6ea9110170a2edbd2
       body: Update layers/meta-variscite-bsp-imx
